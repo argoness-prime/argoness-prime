@@ -3,10 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://argoness-prime.github.io/veristrux/"><img src="https://img.shields.io/badge/Veristrux_Storefront_%26_Express_Desk-38bdf8?style=for-the-badge&labelColor=0b1120" alt="Veristrux Storefront" /></a>
-  <a href="https://github.com/argoness-prime/iron-veil"><img src="https://img.shields.io/badge/Iron_Veil_v1.1-34d399?style=for-the-badge&labelColor=0b1120" alt="Iron Veil v1.1" /></a>
-  <a href="https://github.com/argoness-prime/silicon-tuner"><img src="https://img.shields.io/badge/Silicon_Tuner-a78bfa?style=for-the-badge&labelColor=0b1120" alt="Silicon Tuner" /></a>
-  <a href="mailto:argoness@veristrux.com"><img src="https://img.shields.io/badge/argoness%40veristrux.com-eef2ff?style=for-the-badge&labelColor=0b1120" alt="Email" /></a>
+  <strong><a href="https://argoness-prime.github.io/veristrux/">Veristrux Storefront &amp; $5 Express Desk</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/iron-veil">Iron Veil v1.1</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/silicon-tuner">Hybrid Silicon Tuner</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://argoness-prime.github.io/veristrux/argoness.html">VP Engineering Dossier</a></strong> &nbsp;&middot;&nbsp;
+  <a href="mailto:argoness@veristrux.com"><code>argoness@veristrux.com</code></a>
 </p>
 
 ---

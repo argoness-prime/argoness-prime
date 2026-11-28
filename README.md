@@ -3,10 +3,10 @@
 </div>
 
 <p align="center">
-  <strong><a href="https://argoness-prime.github.io/veristrux/">Veristrux Storefront &amp; $5 Express Desk</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://veristrux.com/">Veristrux Storefront &amp; $5 Express Desk</a></strong> &nbsp;&middot;&nbsp;
   <strong><a href="https://github.com/argoness-prime/iron-veil">Iron Veil v1.1</a></strong> &nbsp;&middot;&nbsp;
   <strong><a href="https://github.com/argoness-prime/silicon-tuner">Hybrid Silicon Tuner</a></strong> &nbsp;&middot;&nbsp;
-  <strong><a href="https://argoness-prime.github.io/veristrux/argoness.html">VP Engineering Dossier</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://veristrux.com/argoness.html">VP Engineering Dossier</a></strong> &nbsp;&middot;&nbsp;
   <a href="mailto:argoness@veristrux.com"><code>argoness@veristrux.com</code></a>
 </p>
 
@@ -26,6 +26,6 @@ VP of Engineering at **Veristrux Inc.**, architecting deterministic developer se
 
 ### Work With Veristrux
 
-- **[$5 Same-Day Express Bugfix & Config Triage Ticket](https://argoness-prime.github.io/veristrux/#checkout)** — Fast, reproducible root-cause patches for Python/TypeScript/CI failures, Claude Code / Cursor hook lockdowns, GPU VRAM configs, and UE5 C++ UBT build errors (includes the full **Iron Veil + Token Miser Pro Kit**).
-- **[Commercial Source Packages ($5 – $12 One-Time, Zero Subscriptions)](https://argoness-prime.github.io/veristrux/)** — Instant MIT-licensed Pro toolkits backed by Veristrux Inc.
-- **Executive Dossier:** [argoness-prime.github.io/veristrux/argoness.html](https://argoness-prime.github.io/veristrux/argoness.html) · Direct: [`argoness@veristrux.com`](mailto:argoness@veristrux.com)
+- **[$5 Same-Day Express Bugfix & Config Triage Ticket](https://veristrux.com/#checkout)** — Fast, reproducible root-cause patches for Python/TypeScript/CI failures, Claude Code / Cursor hook lockdowns, GPU VRAM configs, and UE5 C++ UBT build errors (includes the full **Iron Veil + Token Miser Pro Kit**).
+- **[Commercial Source Packages ($5 – $12 One-Time, Zero Subscriptions)](https://veristrux.com/)** — Instant MIT-licensed Pro toolkits backed by Veristrux Inc.
+- **Executive Dossier:** [argoness-prime.github.io/veristrux/argoness.html](https://veristrux.com/argoness.html) · Direct: [`argoness@veristrux.com`](mailto:argoness@veristrux.com)

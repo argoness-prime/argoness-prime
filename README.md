@@ -3,29 +3,39 @@
 </div>
 
 <p align="center">
-  <strong><a href="https://veristrux.com/">Veristrux Storefront &amp; $5 Express Desk</a></strong> &nbsp;&middot;&nbsp;
-  <strong><a href="https://github.com/argoness-prime/iron-veil">Iron Veil v1.1</a></strong> &nbsp;&middot;&nbsp;
-  <strong><a href="https://github.com/argoness-prime/silicon-tuner">Hybrid Silicon Tuner</a></strong> &nbsp;&middot;&nbsp;
-  <strong><a href="https://veristrux.com/argoness.html">VP Engineering Dossier</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://veristrux.com/">Veristrux Storefront &amp; $5 Toolkits</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/veristrux/releases/tag/tokenczar-v2.0.0">Token Czar v2.0 Free Lite (.exe)</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/iron-veil">Iron Veil</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/ue5-doctor">UE5 Doctor</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://github.com/argoness-prime/silicon-tuner">Silicon Tuner</a></strong> &nbsp;&middot;&nbsp;
+  <strong><a href="https://www.youtube.com/@ArgonessVane">YouTube</a></strong> &nbsp;&middot;&nbsp;
   <a href="mailto:argoness@veristrux.com"><code>argoness@veristrux.com</code></a>
+</p>
+
+<p align="center">
+  <img src="https://veristrux.com/media/tokenczar_v2_showcase.gif" alt="Token Czar v2.0 AST Context Guard" width="48%" />
+  &nbsp;
+  <img src="https://veristrux.com/media/viewdrift_ue59_showcase.gif" alt="ViewDrift UE 5.8/5.9 Verification" width="48%" />
 </p>
 
 ---
 
 ### Engineering Leadership & Shipped Systems
 
-VP of Engineering at **Veristrux Inc.**, architecting deterministic developer security tooling, heterogeneous GPU/DDR5/NPU compute planners, and real-time **Unreal Engine 5.9** C++20 & RDG rendering pipelines.
+VP of Engineering at **Veristrux Inc.** ([veristrux.com](https://veristrux.com/)), building deterministic developer security tooling, heterogeneous GPU/DDR5/NPU compute planners, and real-time **Unreal Engine 5.8 / 5.9** C++20 & RDG rendering pipelines.
 
 | Project | Architecture | Stack & Verification |
 | :--- | :--- | :--- |
-| **[Iron Veil (`v1.1.0`)](https://github.com/argoness-prime/iron-veil)** | `<5 ms` deterministic `PreToolUse` security firewall, Unicode Tag / Trojan-Source Bidi / hidden-DOM sanitizer, repo-trap quarantiner & **Token Miser** AST symbol windowing (`40–70%` cache savings). | Python 3.10+ stdlib · `19/19` adversarial canary · `/plugin marketplace add argoness-prime/iron-veil` |
-| **[Hybrid Silicon Tuner](https://github.com/argoness-prime/silicon-tuner)** | Exact GQA KV-cache + Mixture-of-Experts (`llama.cpp v1.0` ClassLRU / `--n-cpu-moe`) VRAM + DDR5 + 0-VRAM NPU offload planner & `p50/p95` streaming benchmarker. | Sustains `55–73+ tok/s` on 30B–35B MoEs inside `16 GiB` GPUs · `llama-server` / `Ollama` / `vLLM` |
-| **UE 5.8 / 5.9 Engine & Spatial Tooling** | C++20 / UBT / UBA build rescue, `90 Hz` OpenXR stereo frame-time optimization, modular MetaHuman seam continuity (`<= 0.5 mm`), and multi-buffer RDG lookdev verification. | UE 5.4–5.9 · C++20 · HLSL / RDG · Python Editor Automation |
+| **[Token Czar v2.0 Lite (Free `.exe`)](https://github.com/argoness-prime/veristrux/releases/tag/tokenczar-v2.0.0)** | Split-binary host (0 Pro bytes on disk), `<=350`-line AST Symbol-Map Read Shield (`<5 ms`), 80-line breadcrumbs, fail-closed `FileLock`. *(Local hygiene guard — not a provider spend cap.)* | Windows x64 `.exe` · `10/10` self-test · [1080p Demo](https://youtu.be/NMqtSxDWUho) · [YouTube Short](https://youtube.com/shorts/NjCFj6FedDU) · [AST Gist](https://gist.github.com/argoness-prime/7a1a08eaaf97d0db4964b431fac3d878) |
+| **[Iron Veil (`v1.1.0`)](https://github.com/argoness-prime/iron-veil)** | `<5 ms` deterministic `PreToolUse` security firewall, Unicode Tag / Trojan-Source Bidi / hidden-DOM sanitizer, repo-trap quarantiner & **Token Miser** AST windowing (`77.6%–92.2%` context cut). | Python 3.10+ stdlib · `19/19` canary · [$5 Pro Kit (itch.io)](https://argoness-prime.itch.io/iron-veil-token-miser-pro) |
+| **[UE5 Build & VRAM Doctor (`v1.0.0`)](https://github.com/argoness-prime/ue5-doctor)** | `<50 ms` UBT/UAT/Cook log root-cause triage, `LNK2019 -> Build.cs` solver, 16 GB / 90 Hz OpenXR `DefaultEngine.ini` auditor, `.uproject` bloat trimmer. | UE 5.4–5.9 · `10/10` self-test · [$5 Kit (itch.io)](https://argoness-prime.itch.io/ue5-build-vram-doctor) · [Checklist Gist](https://gist.github.com/argoness-prime/aeac84fe9a5ffd89dc989143a8e32572) |
+| **[ViewDrift (`/ppd v1.5.0`) & UE 5.9 Cinema Kit](https://veristrux.com/)** | 29-Prime (`12P+17H`) Laguerre spatial fiducial, `<= 0.50 mm` seam gate, `0.30` Detail Lighting, `64-SPP` PT + standalone `-game` HWRT/DLSS 5 & `-15.5 LUFS` mastering. | UE 5.8–5.9 · C++20 · HLSL/RDG · [1080p Demo](https://youtu.be/f6Me_92YX1U) · [$29 Cinema Kit (itch.io)](https://argoness-prime.itch.io/ue59-cinema-capture-kit) |
+| **[Hybrid Silicon Tuner](https://github.com/argoness-prime/silicon-tuner)** | Exact GQA KV-cache + Mixture-of-Experts (`--n-cpu-moe` / `-cmoe`) VRAM + DDR5 + 0-VRAM NPU planner & `p50/p95` streaming benchmarker. | `llama-server` / `Ollama` / `vLLM` · [Storefront](https://veristrux.com/) |
 
 ---
 
-### Work With Veristrux
+### Start Instantly ($0 – $5, Zero Subscriptions)
 
-- **[$5 Same-Day Express Bugfix & Config Triage Ticket](https://veristrux.com/#checkout)** — Fast, reproducible root-cause patches for Python/TypeScript/CI failures, Claude Code / Cursor hook lockdowns, GPU VRAM configs, and UE5 C++ UBT build errors (includes the full **Iron Veil + Token Miser Pro Kit**).
-- **[Commercial Source Packages ($5 – $12 One-Time, Zero Subscriptions)](https://veristrux.com/)** — Instant MIT-licensed Pro toolkits backed by Veristrux Inc.
-- **Executive Dossier:** [argoness-prime.github.io/veristrux/argoness.html](https://veristrux.com/argoness.html) · Direct: [`argoness@veristrux.com`](mailto:argoness@veristrux.com)
+- **Free Downloads:** [Token Czar v2.0 Lite (`.exe`)](https://github.com/argoness-prime/veristrux/releases/tag/tokenczar-v2.0.0) · [Iron Veil MIT Core](https://github.com/argoness-prime/iron-veil) · [UE5 Doctor MIT Core](https://github.com/argoness-prime/ue5-doctor) · [Silicon Tuner MIT Core](https://github.com/argoness-prime/silicon-tuner)
+- **Instant `$5` One-Time Commercial Kits (`Collected by itch.io` MoR):** [Iron Veil + Token Miser Pro ($5)](https://argoness-prime.itch.io/iron-veil-token-miser-pro) · [UE5 Build & VRAM Doctor ($5)](https://argoness-prime.itch.io/ue5-build-vram-doctor)
+- **Executive Dossier & Full Catalog:** [veristrux.com/argoness.html](https://veristrux.com/argoness.html) · [GitHub Discussions](https://github.com/argoness-prime/veristrux/discussions/1) · [`argoness@veristrux.com`](mailto:argoness@veristrux.com)

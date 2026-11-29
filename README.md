@@ -11,7 +11,7 @@
   <strong><a href="https://github.com/argoness-prime/silicon-tuner">Silicon Tuner</a></strong> &nbsp;&middot;&nbsp;
   <strong><a href="https://bsky.app/profile/veristrux.com">Bluesky</a></strong> &nbsp;&middot;&nbsp;
   <strong><a href="https://www.youtube.com/@ArgonessVane">YouTube</a></strong> &nbsp;&middot;&nbsp;
-  <a href="mailto:argoness@veristrux.com"><code>argoness@veristrux.com</code></a>
+  <strong><a href="https://veristrux.com/argoness.html">Executive Dossier</a></strong>
 </p>
 
 <p align="center">
@@ -42,4 +42,4 @@ VP of Engineering at **Veristrux Inc.** ([veristrux.com](https://veristrux.com/)
 - **Flagship Systems & 48h Engineering Rescues:** [ViewDrift UE 5.9 & Cinema Kit](https://veristrux.com/#flagship) · [Token Czar v2.0 Pro & Waste Estimator](https://veristrux.com/#tokenczar) · [48-Hour C++20 / RDG / MCP Rescues](https://veristrux.com/#rescues)
 - **Free Open-Core & Desktop Downloads:** [Token Czar v2.0 Lite (`.exe`)](https://github.com/argoness-prime/veristrux/releases/tag/tokenczar-v2.0.0) · [Iron Veil MIT Core (`v1.3.0` · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.argoness-prime%2Firon-veil/versions/latest))](https://github.com/argoness-prime/iron-veil) · [UE5 Doctor MIT Core](https://github.com/argoness-prime/ue5-doctor) · [Silicon Tuner MIT Core](https://github.com/argoness-prime/silicon-tuner)
 - **Standalone Python Commercial Kits (`veristrux.com/#toolkits`):** [Iron Veil + Token Miser Pro (`itch.io`)](https://argoness-prime.itch.io/iron-veil-token-miser-pro) · [UE5 Build & VRAM Doctor (`itch.io`)](https://argoness-prime.itch.io/ue5-build-vram-doctor) · [UE 5.9 Cinema Capture Kit (`itch.io`)](https://argoness-prime.itch.io/ue59-cinema-capture-kit)
-- **Executive Dossier & Contact:** [veristrux.com/argoness.html](https://veristrux.com/argoness.html) · [GitHub Discussions](https://github.com/argoness-prime/veristrux/discussions/1) · [`argoness@veristrux.com`](mailto:argoness@veristrux.com)
+- **Executive Dossier & Inquiries:** [veristrux.com/argoness.html](https://veristrux.com/argoness.html) · [GitHub Discussions](https://github.com/argoness-prime/veristrux/discussions/1) · [veristrux.com](https://veristrux.com/)
